@@ -1,55 +1,330 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mateus Pintor — Amostra</title><meta name="theme-color" content="#071a3a"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png"><style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#071a3a;color:#fff8e7;padding-bottom:92px}header{position:relative}.banner{background:#c9a227;color:#071a3a;text-align:center;font-weight:900;padding:10px}.hero img{width:100%;height:62vh;object-fit:cover;object-position:top;display:block}.heroText{padding:20px;background:linear-gradient(#0b2a5b,#071a3a)}h1{font-size:42px;margin:0;color:#f5d76e}h2{color:#f5d76e}main{padding:16px;max-width:760px;margin:auto}.card{background:#fff8e7;color:#14213d;border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 10px 30px #0008}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.svc{background:#102f63;border:1px solid #c9a227;border-radius:18px;padding:16px;min-height:130px}.svc b{font-size:19px;color:#f5d76e}button,.btn{background:#c9a227;color:#071a3a;border:0;border-radius:14px;padding:15px 18px;font-weight:900;font-size:17px;width:100%;cursor:pointer}input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #999;margin:7px 0 14px;font-size:16px}label{font-weight:800}nav{position:fixed;bottom:0;left:0;right:0;background:#04122b;display:grid;grid-template-columns:repeat(5,1fr);padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:9}nav button{background:none;color:#fff8e7;font-size:12px;padding:8px 2px}nav button.on{color:#f5d76e}.page{display:none}.page.on{display:block}img.full{width:100%;border-radius:16px}.tag{display:inline-block;background:#071a3a;color:#f5d76e;padding:5px 10px;border-radius:99px;font-weight:800}.muted{opacity:.85}table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left}.ok{background:#e7f6e7;border-radius:12px;padding:12px;white-space:pre-wrap}
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mateus Pintor — Amostra Premium</title>
+<meta name="description" content="Mateus Pintor: pintura residencial e comercial, textura, grafiato, portões e grades. Peça seu orçamento pelo aplicativo.">
+<meta name="theme-color" content="#071a3a">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<style>
+:root{--navy:#071a3a;--navy2:#0b2a5b;--navy3:#102f63;--gold:#c9a227;--gold2:#f5d76e;--cream:#fff8e7;--ink:#14213d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:radial-gradient(120% 60% at 50% 0%,#123a7d 0%,var(--navy) 55%);color:var(--cream);padding-bottom:104px;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:.3px}
+.banner{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));background-size:200% 100%;animation:shimmer 3.5s linear infinite;color:var(--navy);text-align:center;font-weight:900;letter-spacing:2px;font-size:13px;padding:11px 8px;position:sticky;top:0;z-index:20}
+@keyframes shimmer{to{background-position:200% 0}}
+.hero{position:relative;overflow:hidden}
+.hero .foto{width:100%;height:68vh;min-height:430px;object-fit:cover;object-position:top center;display:block;animation:kenburns 14s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.09) translateY(-8px)}}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,var(--navy) 88%)}
+.selo{position:absolute;top:16px;right:16px;z-index:3;background:rgba(7,26,58,.82);border:1.5px solid var(--gold);color:var(--gold2);border-radius:99px;padding:8px 14px;font-weight:900;font-size:12px;letter-spacing:1.5px;animation:flutua 3s ease-in-out infinite;backdrop-filter:blur(4px)}
+@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.heroText{position:relative;z-index:2;margin-top:-150px;padding:0 20px 8px;max-width:760px;margin-left:auto;margin-right:auto;animation:sobe .9s ease both}
+@keyframes sobe{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.tag{display:inline-block;background:var(--gold);color:var(--navy);padding:6px 14px;border-radius:99px;font-weight:900;font-size:12px;letter-spacing:2px}
+h1{font-size:52px;line-height:1.02;margin:12px 0 8px;color:var(--gold2);text-shadow:0 4px 24px #000c}
+.heroText p{font-size:18px;line-height:1.5;margin:0 0 18px;text-shadow:0 2px 10px #000}
+main{padding:8px 16px 20px;max-width:760px;margin:auto}
+h2{color:var(--gold2);font-size:30px;margin:26px 0 14px}
+h2 .linha{display:block;width:64px;height:3px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:9px;margin-top:8px}
+.card{background:linear-gradient(160deg,#fffdf4,var(--cream));color:var(--ink);border-radius:24px;padding:20px;margin:16px 0;box-shadow:0 16px 40px #0009;border:1px solid #e8d9a8}
+.card h2,.card h3{color:var(--navy2);margin-top:0}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visivel{opacity:1;transform:none}
+button,.btn{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);border:0;border-radius:16px;padding:16px 18px;font-weight:900;font-size:17px;width:100%;cursor:pointer;box-shadow:0 8px 22px #c9a22755;transition:transform .15s ease,box-shadow .15s ease;font-family:inherit}
+button:active{transform:scale(.97)}
+button.secundario{background:transparent;color:var(--gold2);border:1.5px solid var(--gold);box-shadow:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:430px){.grid{grid-template-columns:1fr 1fr;gap:10px}h1{font-size:44px}}
+.svc{background:linear-gradient(160deg,var(--navy3),var(--navy2));border:1px solid #c9a22788;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 30px #0007;transition:transform .25s ease}
+.svc:active{transform:scale(.98)}
+.svc img{width:100%;height:118px;object-fit:cover;display:block}
+.svc .corpo{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.svc .icone{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:14px;display:grid;place-items:center;background:#071a3a99}
+.svc b{font-size:18px;color:var(--gold2);font-family:Georgia,serif}
+.svc p{margin:0;font-size:14px;line-height:1.45;opacity:.92;flex:1}
+.svc button{padding:12px;font-size:15px;margin-top:8px}
+svg.ic{width:26px;height:26px;stroke:var(--gold2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ba{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 14px 34px #0008;border:2px solid #c9a22766;touch-action:none}
+.ba img{position:absolute;top:0;height:100%;width:200%;max-width:none;object-fit:cover;pointer-events:none}
+.ba .depois img{left:-100%}
+.ba .antes{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
+.ba .antes img{left:0}
+.ba .divisor{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--gold2);transform:translateX(-50%);box-shadow:0 0 14px #000}
+.ba .puxador{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:18px;box-shadow:0 6px 18px #000a}
+.ba .rotulo{position:absolute;top:12px;background:rgba(7,26,58,.85);color:var(--gold2);font-weight:900;font-size:12px;letter-spacing:1.5px;padding:6px 12px;border-radius:99px;border:1px solid var(--gold)}
+.ba .rotulo.a{left:12px}.ba .rotulo.d{right:12px}
+.ba input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.passos{display:grid;gap:12px}
+.passo{display:flex;gap:14px;align-items:flex-start}
+.passo .num{flex:0 0 42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-weight:900;font-size:19px;display:grid;place-items:center;box-shadow:0 6px 16px #c9a22766}
+.passo p{margin:2px 0;line-height:1.5}
+input,select,textarea{width:100%;padding:15px;border-radius:14px;border:1.5px solid #cbbd8f;margin:7px 0 16px;font-size:16px;font-family:inherit;background:#fffdf6;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+label{font-weight:800;color:var(--navy2)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0 16px}
+.chip{width:auto;padding:11px 18px;border-radius:99px;background:#fffdf6;color:var(--navy2);border:1.5px solid #cbbd8f;box-shadow:none;font-size:15px}
+.chip.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);border-color:var(--gold)}
+.ok{background:#eef7e9;border:1.5px solid #9ccc8f;border-radius:16px;padding:16px;white-space:pre-wrap;line-height:1.55;animation:sobe .5s ease both}
+.erro{background:#fdecec;border:1.5px solid #e5a3a3;border-radius:14px;padding:13px;margin-top:12px;font-weight:700}
+.muted{opacity:.8;font-size:14px;line-height:1.5}
+table{width:100%;border-collapse:collapse}
+td,th{padding:11px 8px;border-bottom:1px solid #e3d5ac;text-align:left}
+.saldo{font-size:26px;font-weight:900;color:var(--navy2)}
+.estoque-linha{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #e3d5ac}
+.estoque-linha span{flex:1;font-weight:700}
+.estoque-linha button{width:44px;height:44px;padding:0;border-radius:12px;font-size:22px}
+.estoque-linha b{min-width:34px;text-align:center;font-size:18px}
+.item-lista{padding:10px 0;border-bottom:1px solid #e3d5ac;line-height:1.45}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.galeria figure{margin:0;border-radius:18px;overflow:hidden;position:relative;box-shadow:0 10px 26px #0007}
+.galeria img{width:100%;height:150px;object-fit:cover;display:block;transition:transform .5s ease}
+.galeria figure:active img{transform:scale(1.08)}
+.galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(7,26,58,.92));color:var(--gold2);font-weight:800;font-size:14px}
+.page{display:none}.page.on{display:block;animation:sobe .55s ease both}
+nav{position:fixed;bottom:0;left:0;right:0;background:rgba(4,18,43,.96);backdrop-filter:blur(10px);border-top:1.5px solid #c9a22777;display:grid;grid-template-columns:repeat(5,1fr);padding:8px 2px calc(8px + env(safe-area-inset-bottom));z-index:30}
+nav button{background:none;color:#cfd9ee;font-size:11.5px;font-weight:800;padding:7px 1px;box-shadow:none;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav button svg{width:25px;height:25px;stroke:#cfd9ee;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s ease}
+nav button.on{color:var(--gold2);background:#c9a22722}
+nav button.on svg{stroke:var(--gold2);transform:translateY(-3px) scale(1.12)}
+#toast{position:fixed;left:50%;bottom:118px;transform:translate(-50%,20px);background:var(--navy2);color:var(--cream);border:1.5px solid var(--gold);border-radius:16px;padding:14px 20px;font-weight:800;opacity:0;pointer-events:none;transition:.35s ease;z-index:50;max-width:88vw;text-align:center;box-shadow:0 14px 34px #000a}
+#toast.mostra{opacity:1;transform:translate(-50%,0)}
+.rodape{text-align:center;padding:26px 16px 6px;opacity:.85;font-size:14px;line-height:1.6}
+.rodape b{color:var(--gold2);font-family:Georgia,serif;font-size:17px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style></head><body>
 <div class="banner">AMOSTRA PARA APROVAÇÃO</div>
-<section class="hero"><img src="assets/avatar-mateus-v2.webp" alt="Avatar do Mateus pintor"><div class="heroText"><span class="tag">PINTOR PROFISSIONAL</span><h1>Mateus Pintor</h1><p>Renove sua casa ou seu comércio com pintura caprichada, acabamento limpo e compromisso.</p><button id="install">Instalar amostra</button></div></section>
+
+<section class="hero">
+<img class="foto" src="assets/avatar-mateus-v3.webp" alt="Mateus, pintor profissional, com rolinho e pincel">
+<div class="selo">ACABAMENTO PREMIUM</div>
+<div class="heroText">
+<span class="tag">PINTOR PROFISSIONAL</span>
+<h1>Mateus Pintor</h1>
+<p>Renove sua casa ou seu comércio com pintura caprichada, acabamento limpo e compromisso do orçamento à entrega.</p>
+<button id="install">Instalar amostra</button>
+</div>
+</section>
+
 <main>
-<section id="inicio" class="page on"><h2>Serviços</h2><div class="grid" id="services"></div>
-<div class="card"><h2>Antes e depois</h2><img class="full" src="assets/antes-depois.webp" alt="Antes e depois ilustrativo"><p><b>Imagem ilustrativa</b> do resultado de uma pintura renovada.</p></div>
-<div class="card"><h2>Como funciona</h2><p>1. Você pede orçamento.<br>2. O Mateus avalia o serviço.<br>3. Agenda o dia.<br>4. Entrega com acabamento e limpeza.</p><button onclick="go('orcamento')">Pedir orçamento</button></div></section>
+<!-- INÍCIO -->
+<section id="inicio" class="page on">
+<h2 class="reveal">Serviços<span class="linha"></span></h2>
+<div class="grid" id="services"></div>
 
+<div class="card reveal"><h2>Antes e depois</h2>
+<div class="ba" id="ba">
+<div class="depois"><img src="assets/antes-depois.webp" alt="Depois ilustrativo: sala renovada com parede azul-marinho"></div>
+<div class="antes" id="baAntes"><img src="assets/antes-depois.webp" alt="Antes ilustrativo: parede desgastada"></div>
+<span class="rotulo a">ANTES</span><span class="rotulo d">DEPOIS</span>
+<div class="divisor" id="baDiv"></div><div class="puxador" id="baPux">⇔</div>
+<input type="range" id="baRange" min="0" max="100" value="50" aria-label="Deslize para comparar antes e depois">
+</div>
+<p><b>Arraste para comparar.</b> Imagem <b>ilustrativa</b> do resultado de uma pintura renovada.</p>
+<button onclick="go('orcamento')">Quero renovar meu ambiente</button></div>
+
+<div class="card reveal"><h2>Como funciona</h2>
+<div class="passos">
+<div class="passo"><div class="num">1</div><p><b>Você pede orçamento</b> pelo aplicativo, sem compromisso.</p></div>
+<div class="passo"><div class="num">2</div><p><b>O Mateus avalia</b> o serviço e combina tudo com você.</p></div>
+<div class="passo"><div class="num">3</div><p><b>Agenda o dia</b> que funciona para você.</p></div>
+<div class="passo"><div class="num">4</div><p><b>Entrega com acabamento</b> e limpeza do local.</p></div>
+</div><br><button onclick="go('orcamento')">Pedir orçamento</button></div>
+</section>
+
+<!-- ORÇAMENTO -->
 <section id="orcamento" class="page"><div class="card"><h2>Pedir orçamento</h2>
-<label>Seu nome</label><input id="nome" placeholder="Nome">
-<label>Seu WhatsApp</label><input id="tel" inputmode="tel" placeholder="(14) 9....">
-<label>Serviço</label><select id="servico"></select>
-<label>Bairro / cidade</label><input id="local" placeholder="Bairro e cidade">
-<label>Data desejada</label><input id="data" type="date">
-<label>Detalhes</label><textarea id="detalhes" rows="4" placeholder="Ex.: pintar sala e dois quartos"></textarea>
-<button onclick="preview()">Ver mensagem do WhatsApp</button><div id="prev" style="margin-top:14px"></div>
-<p class="muted">Amostra: nada é enviado e nada fica salvo. Na versão completa, envia direto para o WhatsApp do Mateus.</p></div></section>
+<label for="nome">Seu nome</label><input id="nome" placeholder="Seu nome" autocomplete="name">
+<label for="tel">Seu WhatsApp</label><input id="tel" inputmode="tel" placeholder="(14) 9...." autocomplete="tel">
+<label for="servico">Serviço</label><select id="servico"></select>
+<label for="local">Bairro / cidade</label><input id="local" placeholder="Bairro e cidade">
+<label for="data">Data desejada</label><input id="data" type="date">
+<label>Período preferido</label>
+<div class="chips" id="periodos">
+<button type="button" class="chip on" data-v="Manhã">Manhã</button>
+<button type="button" class="chip" data-v="Tarde">Tarde</button>
+<button type="button" class="chip" data-v="Tanto faz">Tanto faz</button>
+</div>
+<label for="detalhes">Detalhes do serviço</label><textarea id="detalhes" rows="4" placeholder="Ex.: pintar sala e dois quartos"></textarea>
+<button onclick="preview()">Ver mensagem do WhatsApp</button>
+<div id="prev" style="margin-top:14px"></div>
+<p class="muted">Amostra: nada é enviado e nada fica salvo. Na versão completa, a mensagem vai direto para o WhatsApp do Mateus.</p></div></section>
 
-<section id="agenda" class="page"><div class="card"><h2>Agenda</h2><p>Escolha uma data desejada no pedido de orçamento. O Mateus confirma o melhor dia e horário com você.</p><button onclick="go('orcamento')">Agendar avaliação</button></div>
-<div class="card"><h2>Preparação</h2><p>• Afaste móveis da parede<br>• Retire quadros e objetos frágeis<br>• O restante o Mateus orienta na avaliação</p></div></section>
+<!-- AGENDA -->
+<section id="agenda" class="page">
+<div class="card"><h2>Agendar avaliação</h2>
+<p>Escolha a data e o período que funcionam para você. O Mateus confirma o melhor dia e horário.</p>
+<label for="dataAgenda">Data desejada</label><input id="dataAgenda" type="date">
+<label>Período</label>
+<div class="chips" id="periodosAgenda">
+<button type="button" class="chip on" data-v="Manhã">Manhã</button>
+<button type="button" class="chip" data-v="Tarde">Tarde</button>
+<button type="button" class="chip" data-v="Tanto faz">Tanto faz</button>
+</div>
+<button onclick="agendar()">Continuar para o orçamento</button></div>
+<div class="card reveal"><h2>Preparação do ambiente</h2>
+<p>• Afaste móveis da parede<br>• Retire quadros e objetos frágeis<br>• O restante o Mateus orienta na avaliação</p></div>
+</section>
 
-<section id="trabalhos" class="page"><div class="card"><h2>Trabalhos</h2><img class="full" src="assets/antes-depois.webp"><p>Antes e depois <b>ilustrativo</b>. Fotos reais dos trabalhos entram na versão completa.</p></div>
-<div class="card"><h2>Acabamentos</h2><p>Fosco, acetinado, textura, grafiato e cores modernas para parede, portão e grade.</p></div></section>
+<!-- TRABALHOS -->
+<section id="trabalhos" class="page">
+<h2 class="reveal">Trabalhos<span class="linha"></span></h2>
+<div class="galeria reveal">
+<figure><img src="assets/servico-residencial.webp" alt="Pintura residencial ilustrativa"><figcaption>Pintura residencial</figcaption></figure>
+<figure><img src="assets/servico-comercial.webp" alt="Pintura comercial ilustrativa"><figcaption>Pintura comercial</figcaption></figure>
+<figure><img src="assets/servico-textura.webp" alt="Textura e grafiato ilustrativos"><figcaption>Textura e grafiato</figcaption></figure>
+<figure><img src="assets/antes-depois.webp" alt="Antes e depois ilustrativo"><figcaption>Antes e depois</figcaption></figure>
+</div>
+<p class="muted" style="margin-top:12px">Fotos <b>ilustrativas</b> dos serviços. Fotos reais dos trabalhos do Mateus entram na versão completa.</p>
+<div class="card reveal"><h2>Acabamentos</h2>
+<div class="chips" id="acabamentos">
+<button type="button" class="chip" onclick="escolherAcabamento(this)">Fosco</button>
+<button type="button" class="chip" onclick="escolherAcabamento(this)">Acetinado</button>
+<button type="button" class="chip" onclick="escolherAcabamento(this)">Textura</button>
+<button type="button" class="chip" onclick="escolherAcabamento(this)">Grafiato</button>
+<button type="button" class="chip" onclick="escolherAcabamento(this)">Cores modernas</button>
+</div>
+<p class="muted">Toque em um acabamento para pedir orçamento com ele.</p></div>
+</section>
 
-<section id="admin" class="page"><div class="card" id="pinBox"><h2>Administração do Mateus</h2><p>Área do dono. PIN da amostra: <b>1234</b></p><label>PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="1234"><button onclick="unlock()">Entrar na Administração</button><p id="pinMsg"></p></div>
+<!-- ADMINISTRAÇÃO -->
+<section id="admin" class="page">
+<div class="card" id="pinBox"><h2>Administração do Mateus</h2>
+<p>Área do dono: clientes, agenda, financeiro, estoque e relatórios.<br>PIN da amostra: <b>1234</b></p>
+<label for="pin">PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="1234">
+<button onclick="unlock()">Entrar na Administração</button><div id="pinMsg"></div></div>
+
 <div id="gestao" style="display:none">
-<div class="card"><h2>Clientes</h2><div id="clientes">Nenhum cliente cadastrado nesta amostra.</div><input id="novoCliente" placeholder="Nome do cliente"><button onclick="addDemo('clientes','novoCliente')">Adicionar cliente (amostra)</button></div>
-<div class="card"><h2>Agenda do dono</h2><input id="novaAgenda" placeholder="Ex.: Segunda 8h - avaliação"><button onclick="addDemo('agendaLista','novaAgenda')">Adicionar na agenda (amostra)</button><div id="agendaLista"></div></div>
-<div class="card"><h2>Financeiro</h2><table><tr><th>Entradas</th><td>R$ 0,00</td></tr><tr><th>Saídas</th><td>R$ 0,00</td></tr><tr><th>Saldo</th><td>R$ 0,00</td></tr></table><p class="muted">Valores zerados na amostra. Nada fica salvo.</p></div>
-<div class="card"><h2>Estoque</h2><table><tr><th>Material</th><th>Qtd.</th></tr><tr><td>Tintas</td><td>0</td></tr><tr><td>Rolinhos e pincéis</td><td>0</td></tr><tr><td>Lixas e fitas</td><td>0</td></tr></table></div>
-<div class="card"><h2>Relatórios</h2><p>Orçamentos, serviços concluídos, recebimentos e materiais — tudo em um lugar na versão completa.</p><button onclick="alert('Relatório da amostra: nenhum dado salvo.')">Ver relatório da amostra</button></div>
+<div class="card"><h2>Clientes</h2><div id="clientes"><p class="muted">Nenhum cliente cadastrado nesta amostra.</p></div>
+<input id="novoCliente" placeholder="Nome do cliente">
+<button onclick="addDemo('clientes','novoCliente')">Adicionar cliente (amostra)</button></div>
+
+<div class="card"><h2>Agenda do dono</h2><div id="agendaLista"><p class="muted">Nenhum compromisso nesta amostra.</p></div>
+<input id="novaAgenda" placeholder="Ex.: Segunda 8h — avaliação">
+<button onclick="addDemo('agendaLista','novaAgenda')">Adicionar na agenda (amostra)</button></div>
+
+<div class="card"><h2>Financeiro</h2>
+<table><tr><th>Entradas</th><td id="finEntradas">R$ 0,00</td></tr>
+<tr><th>Saídas</th><td id="finSaidas">R$ 0,00</td></tr>
+<tr><th>Saldo</th><td class="saldo" id="finSaldo">R$ 0,00</td></tr></table>
+<input id="finValor" inputmode="decimal" placeholder="Valor, ex.: 150">
+<div class="grid">
+<button onclick="lancarFin(true)">+ Entrada</button>
+<button class="secundario" style="color:var(--navy2)" onclick="lancarFin(false)">− Saída</button>
+</div>
+<p class="muted">Lançamentos de demonstração: nada fica salvo nesta amostra.</p></div>
+
+<div class="card"><h2>Estoque</h2><div id="estoque"></div>
+<p class="muted">Toque em + e − para testar. Nada fica salvo nesta amostra.</p></div>
+
+<div class="card"><h2>Relatórios</h2><div id="relatorio"><p class="muted">Orçamentos, serviços concluídos, recebimentos e materiais — tudo em um lugar na versão completa.</p></div>
+<button onclick="verRelatorio()">Ver relatório da amostra</button></div>
 </div></section>
+
+<div class="rodape"><b>Mateus Pintor</b><br>Pintura residencial e comercial • Textura • Grafiato<br><span class="muted">Amostra para aprovação — versão completa com envio direto no WhatsApp.</span></div>
 </main>
+
 <nav>
-<button data-p="inicio" class="on" onclick="go('inicio')">🏠<br>Início</button>
-<button data-p="orcamento" onclick="go('orcamento')">🧾<br>Orçamento</button>
-<button data-p="agenda" onclick="go('agenda')">📅<br>Agenda</button>
-<button data-p="trabalhos" onclick="go('trabalhos')">🎨<br>Trabalhos</button>
-<button data-p="admin" onclick="go('admin')">🔐<br>Administração</button>
+<button data-p="inicio" class="on" onclick="go('inicio')"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M9.5 19.5v-5h5v5"/></svg>Início</button>
+<button data-p="orcamento" onclick="go('orcamento')"><svg viewBox="0 0 24 24"><path d="M6 3.5h9L19 7.5v13H6z"/><path d="M14.5 3.5v4.5H19"/><path d="M9 12h6M9 15.5h6"/></svg>Orçamento</button>
+<button data-p="agenda" onclick="go('agenda')"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 15.5 2 2 4-4"/></svg>Agenda</button>
+<button data-p="trabalhos" onclick="go('trabalhos')"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m4.5 17.5 5-4.5 3.5 3 3-2.5 3.5 3"/></svg>Trabalhos</button>
+<button data-p="admin" onclick="go('admin')"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><circle cx="12" cy="15.2" r="1.6"/></svg>Administração</button>
 </nav>
+<div id="toast" role="status"></div>
+
 <script>
-const servicos=[["Pintura residencial","Casas, salas, quartos e fachadas"],["Pintura comercial","Lojas, salões e empresas"],["Textura","Parede com efeito e proteção"],["Grafiato","Acabamento resistente e bonito"],["Portões e grades","Preparo e pintura de metal"],["Pequenos reparos","Retoques e manutenção da pintura"]];
-services.innerHTML=servicos.map(s=>`<div class="svc"><b>${s[0]}</b><p>${s[1]}</p><button onclick="escolher('${s[0]}')">Pedir orçamento</button></div>`).join('');
-servico.innerHTML=servicos.map(s=>`<option>${s[0]}</option>`).join('');
-function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('on',x.id===p));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.p===p));scrollTo(0,0)}
-function escolher(s){servico.value=s;go('orcamento')}
-function preview(){const t=`Olá, Mateus! Quero um orçamento de pintura.\nNome: ${nome.value||'-'}\nWhatsApp: ${tel.value||'-'}\nServiço: ${servico.value}\nLocal: ${local.value||'-'}\nData desejada: ${data.value||'-'}\nDetalhes: ${detalhes.value||'-'}`;prev.innerHTML='<div class="ok"><b>Prévia da mensagem (amostra, não enviada):</b>\n\n'+t+'</div>'}
-function unlock(){if(pin.value==='1234'){pinBox.style.display='none';gestao.style.display='block'}else pinMsg.textContent='PIN incorreto. Use 1234 nesta amostra.'}
-function addDemo(id,input){const v=document.getElementById(input).value.trim();if(!v)return;const el=document.getElementById(id);if(el.textContent.includes('Nenhum'))el.textContent='';el.innerHTML+='<p>• '+v+' <span class="muted">(amostra, não salva)</span></p>';document.getElementById(input).value=''}
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICONES={
+casa:'<svg class="ic" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M14.5 6.5 19 11v8.5"/></svg>',
+loja:'<svg class="ic" viewBox="0 0 24 24"><path d="M4 10.5 5.5 4h13L20 10.5"/><path d="M4 10.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5.5 13.5v6.5h13v-6.5M9.5 20v-4.5h5V20"/></svg>',
+textura:'<svg class="ic" viewBox="0 0 24 24"><path d="M4 20 14.5 9.5"/><path d="m12 7 5 5-2.5 2.5-5-5z"/><path d="m15.5 3.5 5 5-3 3-5-5z"/></svg>',
+grafiato:'<svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.3h16M4 14.6h16M9.3 4v5.3M14.6 9.3v5.3M9.3 14.6V20"/></svg>',
+portao:'<svg class="ic" viewBox="0 0 24 24"><path d="M4 20V7M9.3 20V7M14.6 20V7M20 20V7"/><path d="M3 7h18M3 15.5h18"/><path d="M4 7l2.6-3L9.3 7l2.6-3 2.7 3 2.7-3L20 7"/></svg>',
+reparo:'<svg class="ic" viewBox="0 0 24 24"><path d="M14.5 4.5a4 4 0 0 0-5.3 5L4 14.7V20h5.3l5.2-5.2a4 4 0 0 0 5-5.3l-3 3-2.7-.7-.7-2.7z"/></svg>'};
+const servicos=[
+["Pintura residencial","Casas, salas, quartos e fachadas com acabamento limpo.","assets/servico-residencial.webp","casa"],
+["Pintura comercial","Lojas, salões e empresas com apresentação profissional.","assets/servico-comercial.webp","loja"],
+["Textura","Parede com efeito, proteção e personalidade.","assets/servico-textura.webp","textura"],
+["Grafiato","Acabamento resistente e bonito para dentro e fora.",null,"grafiato"],
+["Portões e grades","Preparo e pintura de metal com proteção contra ferrugem.",null,"portao"],
+["Pequenos reparos","Retoques e manutenção da pintura sem obra grande.",null,"reparo"]];
+$('services').innerHTML=servicos.map(s=>`<article class="svc reveal">${s[2]?`<img src="${s[2]}" alt="${s[0]} ilustrativo" loading="lazy">`:''}<div class="corpo"><div class="icone">${ICONES[s[3]]}</div><b>${s[0]}</b><p>${s[1]}</p><button onclick="escolher('${s[0]}')">Pedir orçamento</button></div></article>`).join('');
+$('servico').innerHTML=servicos.map(s=>`<option>${s[0]}</option>`).join('');
+
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('on',x.id===p));
+document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.p===p));
+scrollTo({top:0,behavior:'smooth'});observar()}
+function escolher(s){$('servico').value=s;go('orcamento');toast('Serviço escolhido: '+s)}
+function escolherAcabamento(el){document.querySelectorAll('#acabamentos .chip').forEach(c=>c.classList.remove('on'));el.classList.add('on');
+const d=$('detalhes');d.value=(d.value?d.value+' ':'')+'Acabamento desejado: '+el.textContent+'.';go('orcamento');toast('Acabamento: '+el.textContent)}
+
+let periodo='Manhã',periodoAgenda='Manhã';
+function ligarChips(id,fn){$(id).addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;
+$(id).querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));b.classList.add('on');fn(b.dataset.v)})}
+ligarChips('periodos',v=>periodo=v);ligarChips('periodosAgenda',v=>periodoAgenda=v);
+
+function agendar(){if($('dataAgenda').value)$('data').value=$('dataAgenda').value;
+periodo=periodoAgenda;document.querySelectorAll('#periodos .chip').forEach(c=>c.classList.toggle('on',c.dataset.v===periodo));
+go('orcamento');toast('Data e período levados para o orçamento')}
+
+function preview(){const nome=$('nome').value.trim();
+if(!nome){$('prev').innerHTML='<div class="erro">Escreva seu nome para montar a mensagem.</div>';$('nome').focus();return}
+const dataFmt=$('data').value?$('data').value.split('-').reverse().join('/'):'-';
+const t=`Olá, Mateus! Quero um orçamento de pintura.\nNome: ${nome}\nWhatsApp: ${$('tel').value.trim()||'-'}\nServiço: ${$('servico').value}\nLocal: ${$('local').value.trim()||'-'}\nData desejada: ${dataFmt} (${periodo})\nDetalhes: ${$('detalhes').value.trim()||'-'}`;
+$('prev').innerHTML='<div class="ok"><b>Prévia da mensagem (amostra, não enviada):</b>\n\n'+esc(t)+'</div>';
+toast('Mensagem montada — amostra, nada foi enviado')}
+
+function unlock(){if($('pin').value==='1234'){$('pinBox').style.display='none';$('gestao').style.display='block';toast('Bem-vindo à Administração, Mateus')}
+else{$('pinMsg').innerHTML='<div class="erro">PIN incorreto. Use 1234 nesta amostra.</div>'}}
+$('pin').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+
+const contadores={clientes:0,agendaLista:0};
+function addDemo(id,input){const v=$(input).value.trim();if(!v){toast('Escreva algo primeiro');return}
+const el=$(id);if(!contadores[id])el.innerHTML='';contadores[id]++;
+el.insertAdjacentHTML('beforeend','<div class="item-lista">• '+esc(v)+' <span class="muted">(amostra, não salva)</span></div>');
+$(input).value='';toast('Adicionado na amostra')}
+
+let entradas=0,saidas=0;const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function lancarFin(entrada){const v=parseFloat($('finValor').value.replace(',','.'));
+if(!v||v<=0){toast('Escreva um valor válido');return}
+if(entrada)entradas+=v;else saidas+=v;
+$('finEntradas').textContent=brl(entradas);$('finSaidas').textContent=brl(saidas);$('finSaldo').textContent=brl(entradas-saidas);
+$('finValor').value='';toast((entrada?'Entrada':'Saída')+' lançada na amostra')}
+
+const materiais=[["Tintas",0],["Rolinhos e pincéis",0],["Lixas e fitas",0],["Massa corrida",0]];
+function renderEstoque(){$('estoque').innerHTML=materiais.map((m,i)=>`<div class="estoque-linha"><span>${m[0]}</span><button aria-label="Diminuir ${m[0]}" onclick="mexerEstoque(${i},-1)">−</button><b>${m[1]}</b><button aria-label="Aumentar ${m[0]}" onclick="mexerEstoque(${i},1)">+</button></div>`).join('')}
+function mexerEstoque(i,d){materiais[i][1]=Math.max(0,materiais[i][1]+d);renderEstoque()}
+renderEstoque();
+
+function verRelatorio(){$('relatorio').innerHTML=`<table>
+<tr><th>Clientes na amostra</th><td>${contadores.clientes}</td></tr>
+<tr><th>Compromissos na agenda</th><td>${contadores.agendaLista}</td></tr>
+<tr><th>Entradas</th><td>${brl(entradas)}</td></tr>
+<tr><th>Saídas</th><td>${brl(saidas)}</td></tr>
+<tr><th>Saldo</th><td><b>${brl(entradas-saidas)}</b></td></tr>
+<tr><th>Itens em estoque</th><td>${materiais.reduce((a,m)=>a+m[1],0)}</td></tr></table>
+<p class="muted">Relatório da amostra: nenhum dado fica salvo.</p>`;toast('Relatório da amostra atualizado')}
+
+/* antes/depois */
+const baRange=$('baRange');
+function moverBA(v){$('baAntes').style.clipPath=`inset(0 ${100-v}% 0 0)`;$('baDiv').style.left=v+'%';$('baPux').style.left=v+'%'}
+baRange.addEventListener('input',()=>moverBA(baRange.value));moverBA(50);
+
+/* revelar ao rolar */
+let obs;
+function observar(){if(obs)obs.disconnect();
+obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visivel');obs.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal:not(.visivel)').forEach(el=>obs.observe(el))}
+observar();
+
+let toastTimer;
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('mostra');
+clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('mostra'),2800)}
+
 let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
-install.onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice}else alert('Para instalar a amostra: toque nos três pontinhos do navegador e escolha Instalar aplicativo / Adicionar à tela inicial.')};
+$('install').onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice;deferred=null}
+else toast('Para instalar a amostra: toque nos três pontinhos do navegador e escolha Instalar aplicativo / Adicionar à tela inicial.')};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 </script></body></html>
