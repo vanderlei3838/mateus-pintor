@@ -1,0 +1,55 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Mateus Pintor — Amostra</title><meta name="theme-color" content="#071a3a"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png"><style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#071a3a;color:#fff8e7;padding-bottom:92px}header{position:relative}.banner{background:#c9a227;color:#071a3a;text-align:center;font-weight:900;padding:10px}.hero img{width:100%;height:62vh;object-fit:cover;object-position:top;display:block}.heroText{padding:20px;background:linear-gradient(#0b2a5b,#071a3a)}h1{font-size:42px;margin:0;color:#f5d76e}h2{color:#f5d76e}main{padding:16px;max-width:760px;margin:auto}.card{background:#fff8e7;color:#14213d;border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 10px 30px #0008}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.svc{background:#102f63;border:1px solid #c9a227;border-radius:18px;padding:16px;min-height:130px}.svc b{font-size:19px;color:#f5d76e}button,.btn{background:#c9a227;color:#071a3a;border:0;border-radius:14px;padding:15px 18px;font-weight:900;font-size:17px;width:100%;cursor:pointer}input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #999;margin:7px 0 14px;font-size:16px}label{font-weight:800}nav{position:fixed;bottom:0;left:0;right:0;background:#04122b;display:grid;grid-template-columns:repeat(5,1fr);padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:9}nav button{background:none;color:#fff8e7;font-size:12px;padding:8px 2px}nav button.on{color:#f5d76e}.page{display:none}.page.on{display:block}img.full{width:100%;border-radius:16px}.tag{display:inline-block;background:#071a3a;color:#f5d76e;padding:5px 10px;border-radius:99px;font-weight:800}.muted{opacity:.85}table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #ddd;text-align:left}.ok{background:#e7f6e7;border-radius:12px;padding:12px;white-space:pre-wrap}
+</style></head><body>
+<div class="banner">AMOSTRA PARA APROVAÇÃO</div>
+<section class="hero"><img src="assets/avatar-mateus.webp" alt="Avatar do Mateus pintor"><div class="heroText"><span class="tag">PINTOR PROFISSIONAL</span><h1>Mateus Pintor</h1><p>Renove sua casa ou seu comércio com pintura caprichada, acabamento limpo e compromisso.</p><button id="install">Instalar amostra</button></div></section>
+<main>
+<section id="inicio" class="page on"><h2>Serviços</h2><div class="grid" id="services"></div>
+<div class="card"><h2>Antes e depois</h2><img class="full" src="assets/antes-depois.webp" alt="Antes e depois ilustrativo"><p><b>Imagem ilustrativa</b> do resultado de uma pintura renovada.</p></div>
+<div class="card"><h2>Como funciona</h2><p>1. Você pede orçamento.<br>2. O Mateus avalia o serviço.<br>3. Agenda o dia.<br>4. Entrega com acabamento e limpeza.</p><button onclick="go('orcamento')">Pedir orçamento</button></div></section>
+
+<section id="orcamento" class="page"><div class="card"><h2>Pedir orçamento</h2>
+<label>Seu nome</label><input id="nome" placeholder="Nome">
+<label>Seu WhatsApp</label><input id="tel" inputmode="tel" placeholder="(14) 9....">
+<label>Serviço</label><select id="servico"></select>
+<label>Bairro / cidade</label><input id="local" placeholder="Bairro e cidade">
+<label>Data desejada</label><input id="data" type="date">
+<label>Detalhes</label><textarea id="detalhes" rows="4" placeholder="Ex.: pintar sala e dois quartos"></textarea>
+<button onclick="preview()">Ver mensagem do WhatsApp</button><div id="prev" style="margin-top:14px"></div>
+<p class="muted">Amostra: nada é enviado e nada fica salvo. Na versão completa, envia direto para o WhatsApp do Mateus.</p></div></section>
+
+<section id="agenda" class="page"><div class="card"><h2>Agenda</h2><p>Escolha uma data desejada no pedido de orçamento. O Mateus confirma o melhor dia e horário com você.</p><button onclick="go('orcamento')">Agendar avaliação</button></div>
+<div class="card"><h2>Preparação</h2><p>• Afaste móveis da parede<br>• Retire quadros e objetos frágeis<br>• O restante o Mateus orienta na avaliação</p></div></section>
+
+<section id="trabalhos" class="page"><div class="card"><h2>Trabalhos</h2><img class="full" src="assets/antes-depois.webp"><p>Antes e depois <b>ilustrativo</b>. Fotos reais dos trabalhos entram na versão completa.</p></div>
+<div class="card"><h2>Acabamentos</h2><p>Fosco, acetinado, textura, grafiato e cores modernas para parede, portão e grade.</p></div></section>
+
+<section id="admin" class="page"><div class="card" id="pinBox"><h2>Administração do Mateus</h2><p>Área do dono. PIN da amostra: <b>1234</b></p><label>PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="1234"><button onclick="unlock()">Entrar na Administração</button><p id="pinMsg"></p></div>
+<div id="gestao" style="display:none">
+<div class="card"><h2>Clientes</h2><div id="clientes">Nenhum cliente cadastrado nesta amostra.</div><input id="novoCliente" placeholder="Nome do cliente"><button onclick="addDemo('clientes','novoCliente')">Adicionar cliente (amostra)</button></div>
+<div class="card"><h2>Agenda do dono</h2><input id="novaAgenda" placeholder="Ex.: Segunda 8h - avaliação"><button onclick="addDemo('agendaLista','novaAgenda')">Adicionar na agenda (amostra)</button><div id="agendaLista"></div></div>
+<div class="card"><h2>Financeiro</h2><table><tr><th>Entradas</th><td>R$ 0,00</td></tr><tr><th>Saídas</th><td>R$ 0,00</td></tr><tr><th>Saldo</th><td>R$ 0,00</td></tr></table><p class="muted">Valores zerados na amostra. Nada fica salvo.</p></div>
+<div class="card"><h2>Estoque</h2><table><tr><th>Material</th><th>Qtd.</th></tr><tr><td>Tintas</td><td>0</td></tr><tr><td>Rolinhos e pincéis</td><td>0</td></tr><tr><td>Lixas e fitas</td><td>0</td></tr></table></div>
+<div class="card"><h2>Relatórios</h2><p>Orçamentos, serviços concluídos, recebimentos e materiais — tudo em um lugar na versão completa.</p><button onclick="alert('Relatório da amostra: nenhum dado salvo.')">Ver relatório da amostra</button></div>
+</div></section>
+</main>
+<nav>
+<button data-p="inicio" class="on" onclick="go('inicio')">🏠<br>Início</button>
+<button data-p="orcamento" onclick="go('orcamento')">🧾<br>Orçamento</button>
+<button data-p="agenda" onclick="go('agenda')">📅<br>Agenda</button>
+<button data-p="trabalhos" onclick="go('trabalhos')">🎨<br>Trabalhos</button>
+<button data-p="admin" onclick="go('admin')">🔐<br>Administração</button>
+</nav>
+<script>
+const servicos=[["Pintura residencial","Casas, salas, quartos e fachadas"],["Pintura comercial","Lojas, salões e empresas"],["Textura","Parede com efeito e proteção"],["Grafiato","Acabamento resistente e bonito"],["Portões e grades","Preparo e pintura de metal"],["Pequenos reparos","Retoques e manutenção da pintura"]];
+services.innerHTML=servicos.map(s=>`<div class="svc"><b>${s[0]}</b><p>${s[1]}</p><button onclick="escolher('${s[0]}')">Pedir orçamento</button></div>`).join('');
+servico.innerHTML=servicos.map(s=>`<option>${s[0]}</option>`).join('');
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('on',x.id===p));document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x.dataset.p===p));scrollTo(0,0)}
+function escolher(s){servico.value=s;go('orcamento')}
+function preview(){const t=`Olá, Mateus! Quero um orçamento de pintura.\nNome: ${nome.value||'-'}\nWhatsApp: ${tel.value||'-'}\nServiço: ${servico.value}\nLocal: ${local.value||'-'}\nData desejada: ${data.value||'-'}\nDetalhes: ${detalhes.value||'-'}`;prev.innerHTML='<div class="ok"><b>Prévia da mensagem (amostra, não enviada):</b>\n\n'+t+'</div>'}
+function unlock(){if(pin.value==='1234'){pinBox.style.display='none';gestao.style.display='block'}else pinMsg.textContent='PIN incorreto. Use 1234 nesta amostra.'}
+function addDemo(id,input){const v=document.getElementById(input).value.trim();if(!v)return;const el=document.getElementById(id);if(el.textContent.includes('Nenhum'))el.textContent='';el.innerHTML+='<p>• '+v+' <span class="muted">(amostra, não salva)</span></p>';document.getElementById(input).value=''}
+let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
+install.onclick=async()=>{if(deferred){deferred.prompt();await deferred.userChoice}else alert('Para instalar a amostra: toque nos três pontinhos do navegador e escolha Instalar aplicativo / Adicionar à tela inicial.')};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
